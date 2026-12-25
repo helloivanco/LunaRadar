@@ -27,5 +27,8 @@
     "postcss": "latest",
     "tailwindcss": "latest",
     "typescript": "^4.7.4"
+  },
+  "overrides": {
+    "axios": "^0.36.0"
   }
 }
